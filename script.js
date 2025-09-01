@@ -13,7 +13,7 @@ const modalImg = document.getElementById('expandedImg');
 const captionText = document.getElementById('caption');
 
 function expandImage(element) {
-    modal.style.display = 'block'; // 'flex' activa el centrado
+    modal.style.display = 'flex'; // 'flex' activa el centrado
     modalImg.src = element.src;
     captionText.innerHTML = element.alt;
 }
