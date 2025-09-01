@@ -6,14 +6,13 @@ document.getElementById('contact-form').addEventListener('submit', function(even
     
     this.reset();
 });
-
 // Image Modal functionality
 const modal = document.getElementById('modal');
 const modalImg = document.getElementById('expandedImg');
 const captionText = document.getElementById('caption');
 
 function expandImage(element) {
-    modal.style.display = 'flex'; // 'flex' activa el centrado
+    modal.style.display = 'flex'; /* Lo cambiamos a flex para centrar */
     modalImg.src = element.src;
     captionText.innerHTML = element.alt;
 }

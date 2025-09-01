@@ -188,8 +188,9 @@ section {
 }
 
 /* Modal para imágenes expandidas */
+/* Modal para imágenes expandidas */
 .modal {
-    display: none !important; /* Se cambia a 'flex' con JavaScript */
+    display: none; /* Oculto por defecto. JavaScript se encargará de mostrarlo. */
     position: fixed;
     z-index: 100;
     left: 0;
@@ -198,10 +199,8 @@ section {
     height: 100%;
     overflow: auto;
     background-color: rgba(0,0,0,0.9);
-    padding-top: 2vh;
     
-    /* Centrado de la imagen */
-    display: flex;
+    /* Propiedades de Flexbox para el centrado, solo se aplican cuando el modal está visible */
     justify-content: center;
     align-items: center;
 }
@@ -211,13 +210,11 @@ section {
     width: 90%;
     max-width: 900px;
     max-height: 90vh;
-    margin: auto;
     object-fit: contain;
     border-radius: 8px;
     box-shadow: 0 0 20px rgba(0,0,0,0.7);
     animation-name: zoom;
     animation-duration: 0.6s;
-    transition: transform 0.3s ease-out;
 }
 
 @keyframes zoom {
