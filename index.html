@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arcen Aberturas - Calidad y Diseño en Cada Detalle</title>
+    <link rel="shortcut icon" href="images/favi.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <img src="images/logo.png" alt="Logo de Arcen Aberturas">
+            <p>Innovación y Excelencia en Aberturas de Aluminio y PVC</p>
+            <a href="#contacto" class="btn-primary">¡Solicitá tu Presupuesto!</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="intro">
+            <div class="container">
+                <h2>Transformamos tus Espacios con Aberturas de Vanguardia</h2>
+                <p>En Arcen Aberturas, la calidad y el diseño se unen para ofrecerte las mejores soluciones en <strong>aberturas de aluminio y PVC</strong>. Desde la robustez del aluminio hasta la eficiencia térmica del PVC, cada producto está pensado para durar y embellecer tu hogar o proyecto en Mar del Plata y la región.</p>
+            </div>
+        </section>
+
+        <section id="por-que-elegirnos">
+            <div class="container">
+                <h2>¿Por Qué Elegir Arcen Aberturas?</h2>
+                <div class="razones-grid">
+                    <div class="razon-item">
+                        <h3>Experiencia y Trayectoria</h3>
+                        <p>Años de experiencia en el mercado local, brindando confianza y calidad comprobada.</p>
+                    </div>
+                    <div class="razon-item">
+                        <h3>Materiales Premium</h3>
+                        <p>Trabajamos con las mejores líneas de aluminio y PVC (Schüco), garantizando durabilidad y eficiencia.</p>
+                    </div>
+                    <div class="razon-item">
+                        <h3>Diseño Personalizado</h3>
+                        <p>Nos adaptamos a tus necesidades, ofreciendo soluciones estéticas y funcionales para cada proyecto.</p>
+                    </div>
+                    <div class="razon-item">
+                        <h3>Asesoramiento Profesional</h3>
+                        <p>Te acompañamos en cada paso, desde la elección hasta la instalación, con un equipo experto.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios">
+            <div class="container">
+                <h2>Nuestras Líneas de Productos</h2>
+                <div class="servicio-item">
+                    <h3>Aluminio: Resistencia y Versatilidad</h3>
+                    <p>Ofrecemos una amplia gama de sistemas de aluminio, ideales para quienes buscan durabilidad y un toque moderno:</p>
+                    <ul>
+                        <li>Línea Herrero: La opción económica y funcional.</li>
+                        <li>Línea Módena Frío: Estilo y rendimiento estándar.</li>
+                        <li>Línea A30 Frío: Mayor robustez y diseño avanzado.</li>
+                        <li>Línea A40 Frío y RPT (Ruptura de Puente Térmico): Máxima eficiencia energética y acústica.</li>
+                        <li>Sistema de Barandas: Seguridad con diseño vanguardista.</li>
+                        <li>Frente Integral: Soluciones de fachadas modernas y elegantes.</li>
+                    </ul>
+                </div>
+                <div class="servicio-item">
+                    <h3>PVC: Innovación y Aislamiento con Schüco</h3>
+                    <p>Para la máxima eficiencia térmica y acústica, nuestras aberturas de PVC de la línea Schüco son la elección perfecta. Disfrutá de ambientes más confortables, silenciosos y con un menor consumo energético. Ideal para climas como el de Mar del Plata.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria">
+            <div class="container">
+                <h2>Inspirate: Galería de Proyectos</h2>
+                <div class="galeria-grid">
+                    <img src="images/img19.jpeg" alt="Porton Aluminio Herrero" onclick="expandImage(this)">
+                    <img src="path/to/pvc-schuco-ventana.jpg" alt="Ventana de PVC Schüco en color madera" onclick="expandImage(this)">
+                    <img src="path/to/frente-integral-edificio.jpg" alt="Frente integral moderno de edificio" onclick="expandImage(this)">
+                    <img src="path/to/baranda-vidrio.jpg" alt="Baranda de vidrio templado con perfiles de aluminio" onclick="expandImage(this)">
+                    <img src="path/to/modena-puerta.jpg" alt="Puerta balcón línea Módena" onclick="expandImage(this)">
+                    <img src="path/to/pvc-schuco-puerta.jpg" alt="Puerta de PVC Schüco de alta gama" onclick="expandImage(this)">
+                </div>
+            </div>
+        </section>
+        
+        <div id="modal" class="modal">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <img class="modal-content" id="expandedImg">
+            <div id="caption"></div>
+        </div>
+
+        <section id="contacto">
+            <div class="container">
+                <h2>¡Hablemos de tu Proyecto!</h2>
+                <p>Contanos qué tenés en mente. Solicita tu presupuesto sin cargo. Estamos en Mar del Plata para asesorarte y encontrar la solución perfecta.</p>
+                <form id="contact-form">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="telefono">Teléfono (opcional):</label>
+                    <input type="tel" id="telefono" name="telefono">
+                    
+                    <label for="mensaje">Contanos sobre tu proyecto:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                    
+                    <button type="submit">Enviar Consulta</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="info-contacto">
+            <div class="container">
+                <h2>Nuestros Datos y Redes</h2>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <i class="icon">📍</i>
+                        <h3>Dirección</h3>
+                        <p>Italia 4191<br>Mar del Plata, Buenos Aires</p>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3143.627511741499!2d-57.58608042434167!3d-38.009147945229444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9584decf108b04d1%3A0x2a69460f1910b2f2!2sAJC%2C%20Italia%204191%2C%20B7602%20Mar%20del%20Plata%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1756745283344!5m2!1ses-419!2sar"  style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    
+                    </div>
+                    <div class="info-item">
+                        <i class="icon">📞</i>
+                        <h3>Teléfono</h3>
+                        <p>+54 9 223 6892376</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="icon">📧</i>
+                        <h3>Email</h3>
+                        <p>contacto@arcenaberturas.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="icon">📱</i>
+                        <h3>Redes Sociales</h3>
+                        <p class="social-links">
+                            <a href="URL_DE_TU_FACEBOOK" target="_blank">Facebook</a> | 
+                            <a href="URL_DE_TU_INSTAGRAM" target="_blank">Instagram</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Arcen Aberturas. Todos los derechos reservados.</p>
+            <p>Diseñado con pasión en Mar del Plata.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
