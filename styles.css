@@ -189,7 +189,7 @@ section {
 
 /* Modal para imágenes expandidas */
 .modal {
-    display: none; /* Se cambia a 'flex' con JavaScript */
+    display: none !important; /* Se cambia a 'flex' con JavaScript */
     position: fixed;
     z-index: 100;
     left: 0;
